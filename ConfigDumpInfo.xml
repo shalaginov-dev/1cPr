@@ -25,8 +25,8 @@
 			<Metadata name="Document.ПоступлениеТоваров.Attribute.Склад" id="d46266af-4187-431b-8918-93755cfe4c2a"/>
 			<Metadata name="Document.ПоступлениеТоваров.TabularSection.Товары.Attribute.Цена" id="e0f60f3e-ff17-48e6-82fa-e9ff6660fe50"/>
 		</Metadata>
-		<Metadata name="Document.ПоступлениеТоваров.Form.ФормаДокумента" id="7194b5c3-fb03-4262-b448-cfca9230419e" configVersion="7de37a29578ded4d99ce4c51e5ce9f4300000000"/>
-		<Metadata name="Document.ПоступлениеТоваров.Form.ФормаДокумента.Form" id="7194b5c3-fb03-4262-b448-cfca9230419e.0" configVersion="d3e506897b1d374ba5a8709e51f04a5c00000000"/>
+		<Metadata name="Document.ПоступлениеТоваров.Form.ФормаДокумента" id="7194b5c3-fb03-4262-b448-cfca9230419e" configVersion="5c2e5d0a280a2841a399f86470e0abb400000000"/>
+		<Metadata name="Document.ПоступлениеТоваров.Form.ФормаДокумента.Form" id="7194b5c3-fb03-4262-b448-cfca9230419e.0" configVersion="e40e71d5c3828244b06869b27e88a38800000000"/>
 		<Metadata name="Document.РеализацияТоваров" id="37012d3d-709f-4f96-8702-b183eeb3b829" configVersion="7b93b353cf01f04d87663e624df4389f00000000">
 			<Metadata name="Document.РеализацияТоваров.TabularSection.Товары.Attribute.Цена" id="0c11e57a-038c-48d7-aa91-12acac3626ec"/>
 			<Metadata name="Document.РеализацияТоваров.TabularSection.Товары.Attribute.Количество" id="0e02df8f-17dd-4f09-a704-2aceef288b2f"/>
