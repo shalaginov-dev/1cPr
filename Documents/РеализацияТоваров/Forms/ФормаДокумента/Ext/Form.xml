@@ -26,6 +26,12 @@
 			<ContextMenu name="КассирКонтекстноеМеню" id="8"/>
 			<ExtendedTooltip name="КассирРасширеннаяПодсказка" id="9"/>
 		</InputField>
+		<InputField name="Покупатель" id="41">
+			<DataPath>Объект.Покупатель</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ПокупательКонтекстноеМеню" id="42"/>
+			<ExtendedTooltip name="ПокупательРасширеннаяПодсказка" id="43"/>
+		</InputField>
 		<InputField name="Склад" id="10">
 			<DataPath>Объект.Склад</DataPath>
 			<EditMode>EnterOnInput</EditMode>

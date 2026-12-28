@@ -15,7 +15,7 @@
 			<Metadata name="Catalog.Товары.Attribute.Вид" id="96d493bf-d217-4404-aef5-1959688817cd"/>
 			<Metadata name="Catalog.Товары.Attribute.Артикул" id="ee63dfa5-425c-48c3-b651-adea8a0f0b08"/>
 		</Metadata>
-		<Metadata name="Configuration.ТорговыйУчет" id="33a16c16-5f4f-469f-8bd1-e47c7338fa44" configVersion="1170f26f4862c540891694b0bdd36fa500000000"/>
+		<Metadata name="Configuration.ТорговыйУчет" id="33a16c16-5f4f-469f-8bd1-e47c7338fa44" configVersion="9dcba23b344ffd488bc504efa961b91900000000"/>
 		<Metadata name="Document.ПоступлениеТоваров" id="b95c5606-74f5-4a90-a73f-8737a17bd34b" configVersion="f88f7ddffa61d0409e4b51accd1fb17a00000000">
 			<Metadata name="Document.ПоступлениеТоваров.TabularSection.Товары.Attribute.Сумма" id="117022f5-3a9c-417e-9b3a-0cbc98244e6c"/>
 			<Metadata name="Document.ПоступлениеТоваров.TabularSection.Товары.Attribute.Номенклатура" id="65d0df2e-dd96-4ee4-aee9-e8de50322cf5"/>
@@ -25,9 +25,9 @@
 			<Metadata name="Document.ПоступлениеТоваров.Attribute.Склад" id="d46266af-4187-431b-8918-93755cfe4c2a"/>
 			<Metadata name="Document.ПоступлениеТоваров.TabularSection.Товары.Attribute.Цена" id="e0f60f3e-ff17-48e6-82fa-e9ff6660fe50"/>
 		</Metadata>
-		<Metadata name="Document.ПоступлениеТоваров.Form.ФормаДокумента" id="7194b5c3-fb03-4262-b448-cfca9230419e" configVersion="5c2e5d0a280a2841a399f86470e0abb400000000"/>
-		<Metadata name="Document.ПоступлениеТоваров.Form.ФормаДокумента.Form" id="7194b5c3-fb03-4262-b448-cfca9230419e.0" configVersion="e40e71d5c3828244b06869b27e88a38800000000"/>
-		<Metadata name="Document.РеализацияТоваров" id="37012d3d-709f-4f96-8702-b183eeb3b829" configVersion="28c18fa7ac890641a2288c7ab13feec400000000">
+		<Metadata name="Document.ПоступлениеТоваров.Form.ФормаДокумента" id="7194b5c3-fb03-4262-b448-cfca9230419e" configVersion="f4f9ffdca23ba746a7404129cd2db0ed00000000"/>
+		<Metadata name="Document.ПоступлениеТоваров.Form.ФормаДокумента.Form" id="7194b5c3-fb03-4262-b448-cfca9230419e.0" configVersion="05cb5998e0e525479139b02da7b7635c00000000"/>
+		<Metadata name="Document.РеализацияТоваров" id="37012d3d-709f-4f96-8702-b183eeb3b829" configVersion="387c14e5c886d744b4290ce83c4b8bc500000000">
 			<Metadata name="Document.РеализацияТоваров.TabularSection.Товары.Attribute.Цена" id="0c11e57a-038c-48d7-aa91-12acac3626ec"/>
 			<Metadata name="Document.РеализацияТоваров.TabularSection.Товары.Attribute.Количество" id="0e02df8f-17dd-4f09-a704-2aceef288b2f"/>
 			<Metadata name="Document.РеализацияТоваров.TabularSection.Товары" id="3b475ce0-b681-4db3-8d63-707058e039f6"/>
@@ -35,9 +35,10 @@
 			<Metadata name="Document.РеализацияТоваров.TabularSection.Товары.Attribute.Номенклатура" id="822d4722-16f8-4323-a6b5-a7366f6ef8da"/>
 			<Metadata name="Document.РеализацияТоваров.TabularSection.Товары.Attribute.Сумма" id="8c2aec7c-08d8-41e4-99a3-55cd87a31aea"/>
 			<Metadata name="Document.РеализацияТоваров.Attribute.Кассир" id="ad6a29fa-3c0d-49a3-82e4-181e641caeeb"/>
+			<Metadata name="Document.РеализацияТоваров.Attribute.Покупатель" id="fb5087a0-b003-40bc-aa02-05a9792e8ed6"/>
 		</Metadata>
-		<Metadata name="Document.РеализацияТоваров.Form.ФормаДокумента" id="11cfa72a-ed94-4ac8-b58a-ae5061240761" configVersion="4c069ba22825ec4fb216ef8008395b5f00000000"/>
-		<Metadata name="Document.РеализацияТоваров.Form.ФормаДокумента.Form" id="11cfa72a-ed94-4ac8-b58a-ae5061240761.0" configVersion="504f9ea9fc75c241bbf50c20ec738d4500000000"/>
+		<Metadata name="Document.РеализацияТоваров.Form.ФормаДокумента" id="11cfa72a-ed94-4ac8-b58a-ae5061240761" configVersion="89f1a77e96fa5743977ea29f7acddbc900000000"/>
+		<Metadata name="Document.РеализацияТоваров.Form.ФормаДокумента.Form" id="11cfa72a-ed94-4ac8-b58a-ae5061240761.0" configVersion="e306d7eea6cd95429334687b9e95f95600000000"/>
 		<Metadata name="Enum.ВидыНоменклатуры" id="11392d8d-20cd-47ec-8909-a591e8772a9a" configVersion="5cf1d0efbb661242833e5b4214457f2900000000">
 			<Metadata name="Enum.ВидыНоменклатуры.EnumValue.Услуга" id="0189ecb3-ed7f-48b9-a9e0-79504e9cdc46"/>
 			<Metadata name="Enum.ВидыНоменклатуры.EnumValue.Товар" id="d1d24a9a-3980-4a25-8fab-6931cd583824"/>
